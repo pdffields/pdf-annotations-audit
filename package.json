@@ -1,0 +1,13 @@
+{
+  "name": "pdf-annotations-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit PDF markup annotations locally (Highlight, Underline, StrikeOut, FreeText, Ink, Text sticky notes, authors, and reply chains).",
+  "type": "module",
+  "bin": { "pdf-annotations-audit": "./cli.mjs" },
+  "scripts": { "test": "node cli.test.mjs" },
+  "keywords": ["pdf", "annotate-pdf", "pdf-annotations", "highlights", "pdf-audit", "cli", "zero-dependency"],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/annotate-pdf",
+  "repository": { "type": "git", "url": "https://github.com/pdffields/pdf-annotations-audit.git" }
+}
